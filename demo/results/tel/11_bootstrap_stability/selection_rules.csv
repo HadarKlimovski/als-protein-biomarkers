@@ -1,3 +1,0 @@
-"rule","n_selected","proteins","key_proteins_selected","threshold"
-"mb_q20_ev1",2,"GSN, IGFBP2","GSN, IGFBP2","top 20 in >= 81.7% of resamples"
-"spline_knee",2,"GSN, IGFBP2","GSN, IGFBP2","|log HR| >= 0.268 (spline upper knee)"
