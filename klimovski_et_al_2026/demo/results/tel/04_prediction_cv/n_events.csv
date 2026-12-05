@@ -1,0 +1,137 @@
+"anchor","slope","data","transform","model","clin","data_label","config","label","n_imp","n_usable","n","n_min","n_max","events","n_excluded_missing","n_excluded_fp_domain","cv_runs","cv_runs_failed","n_fits","n_failed_fits","n_metric_failures","seconds"
+"sampling","with","complete","raw","main","age_onset+sex_female+bulbar+delay+slope","Complete case","clinical","Clinical",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","complete","raw","main","age_onset+sex_female+bulbar+delay+slope","Complete case","GSN","+ GSN",0,"300","300","300","300","226","0","0",1,0,60,0,0,0.3
+"sampling","with","complete","raw","main","age_onset+sex_female+bulbar+delay+slope","Complete case","IGFBP2","+ IGFBP2",0,"300","300","300","300","226","0","0",1,0,60,0,0,0.3
+"sampling","with","complete","raw","main","age_onset+sex_female+bulbar+delay+slope","Complete case","MEGF10","+ MEGF10",0,"300","300","300","300","226","0","0",1,0,60,0,0,0.5
+"sampling","with","complete","raw","main","age_onset+sex_female+bulbar+delay+slope","Complete case","GSN_IGFBP2","+ GSN + IGFBP2",0,"300","300","300","300","226","0","0",1,0,60,0,0,0.4
+"sampling","with","complete","raw","main","age_onset+sex_female+bulbar+delay+slope","Complete case","GSN_MEGF10","+ GSN + MEGF10",0,"300","300","300","300","226","0","0",1,0,60,0,0,0.4
+"sampling","with","complete","raw","main","age_onset+sex_female+bulbar+delay+slope","Complete case","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,60,0,0,0.4
+"sampling","with","complete","raw","main","age_onset+sex_female+bulbar+delay+slope","Complete case","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,60,0,0,0.4
+"sampling","with","complete","raw","odds","age_onset+sex_female+bulbar+delay+slope","Complete case","clinical","Clinical",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","complete","raw","odds","age_onset+sex_female+bulbar+delay+slope","Complete case","GSN","+ GSN",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","complete","raw","odds","age_onset+sex_female+bulbar+delay+slope","Complete case","IGFBP2","+ IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","with","complete","raw","odds","age_onset+sex_female+bulbar+delay+slope","Complete case","MEGF10","+ MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,1.9
+"sampling","with","complete","raw","odds","age_onset+sex_female+bulbar+delay+slope","Complete case","GSN_IGFBP2","+ GSN + IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","complete","raw","odds","age_onset+sex_female+bulbar+delay+slope","Complete case","GSN_MEGF10","+ GSN + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,1.9
+"sampling","with","complete","raw","odds","age_onset+sex_female+bulbar+delay+slope","Complete case","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","complete","raw","odds","age_onset+sex_female+bulbar+delay+slope","Complete case","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","with","complete","fp","main","age_onset+sex_female+bulbar+delay+slope","Complete case","clinical","Clinical",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","with","complete","fp","main","age_onset+sex_female+bulbar+delay+slope","Complete case","GSN","+ GSN",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","complete","fp","main","age_onset+sex_female+bulbar+delay+slope","Complete case","IGFBP2","+ IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.3
+"sampling","with","complete","fp","main","age_onset+sex_female+bulbar+delay+slope","Complete case","MEGF10","+ MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","complete","fp","main","age_onset+sex_female+bulbar+delay+slope","Complete case","GSN_IGFBP2","+ GSN + IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","complete","fp","main","age_onset+sex_female+bulbar+delay+slope","Complete case","GSN_MEGF10","+ GSN + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","complete","fp","main","age_onset+sex_female+bulbar+delay+slope","Complete case","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","complete","fp","main","age_onset+sex_female+bulbar+delay+slope","Complete case","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","common","raw","main","age_onset+sex_female+bulbar+delay+slope","Common sample","clinical","Clinical",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","with","common","raw","main","age_onset+sex_female+bulbar+delay+slope","Common sample","GSN","+ GSN",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","common","raw","main","age_onset+sex_female+bulbar+delay+slope","Common sample","IGFBP2","+ IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","common","raw","main","age_onset+sex_female+bulbar+delay+slope","Common sample","MEGF10","+ MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","common","raw","main","age_onset+sex_female+bulbar+delay+slope","Common sample","GSN_IGFBP2","+ GSN + IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","common","raw","main","age_onset+sex_female+bulbar+delay+slope","Common sample","GSN_MEGF10","+ GSN + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","common","raw","main","age_onset+sex_female+bulbar+delay+slope","Common sample","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","with","common","raw","main","age_onset+sex_female+bulbar+delay+slope","Common sample","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","common","fp","main","age_onset+sex_female+bulbar+delay+slope","Common sample","clinical","Clinical",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","common","fp","main","age_onset+sex_female+bulbar+delay+slope","Common sample","GSN","+ GSN",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","common","fp","main","age_onset+sex_female+bulbar+delay+slope","Common sample","IGFBP2","+ IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.3
+"sampling","with","common","fp","main","age_onset+sex_female+bulbar+delay+slope","Common sample","MEGF10","+ MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","common","fp","main","age_onset+sex_female+bulbar+delay+slope","Common sample","GSN_IGFBP2","+ GSN + IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","common","fp","main","age_onset+sex_female+bulbar+delay+slope","Common sample","GSN_MEGF10","+ GSN + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","with","common","fp","main","age_onset+sex_female+bulbar+delay+slope","Common sample","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","with","common","fp","main","age_onset+sex_female+bulbar+delay+slope","Common sample","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","with","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","clinical","Clinical",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","with","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN","+ GSN",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","IGFBP2","+ IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","MEGF10","+ MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","with","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN_IGFBP2","+ GSN + IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN_MEGF10","+ GSN + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","with","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","clinical","Clinical",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN","+ GSN",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","IGFBP2","+ IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","MEGF10","+ MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN_IGFBP2","+ GSN + IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN_MEGF10","+ GSN + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","clinical","Clinical",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN","+ GSN",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","IGFBP2","+ IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","MEGF10","+ MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN_IGFBP2","+ GSN + IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","with","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN_MEGF10","+ GSN + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","with","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","clinical","Clinical",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","with","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN","+ GSN",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","IGFBP2","+ IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","MEGF10","+ MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN_IGFBP2","+ GSN + IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN_MEGF10","+ GSN + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","with","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","with","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+slope+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","complete","raw","main","age_onset+sex_female+bulbar+delay","Complete case","clinical","Clinical",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","complete","raw","main","age_onset+sex_female+bulbar+delay","Complete case","GSN","+ GSN",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","without","complete","raw","main","age_onset+sex_female+bulbar+delay","Complete case","IGFBP2","+ IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","without","complete","raw","main","age_onset+sex_female+bulbar+delay","Complete case","MEGF10","+ MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","complete","raw","main","age_onset+sex_female+bulbar+delay","Complete case","GSN_IGFBP2","+ GSN + IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","complete","raw","main","age_onset+sex_female+bulbar+delay","Complete case","GSN_MEGF10","+ GSN + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","complete","raw","main","age_onset+sex_female+bulbar+delay","Complete case","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","without","complete","raw","main","age_onset+sex_female+bulbar+delay","Complete case","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","complete","fp","main","age_onset+sex_female+bulbar+delay","Complete case","clinical","Clinical",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","complete","fp","main","age_onset+sex_female+bulbar+delay","Complete case","GSN","+ GSN",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","without","complete","fp","main","age_onset+sex_female+bulbar+delay","Complete case","IGFBP2","+ IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","complete","fp","main","age_onset+sex_female+bulbar+delay","Complete case","MEGF10","+ MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","complete","fp","main","age_onset+sex_female+bulbar+delay","Complete case","GSN_IGFBP2","+ GSN + IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,2.1
+"sampling","without","complete","fp","main","age_onset+sex_female+bulbar+delay","Complete case","GSN_MEGF10","+ GSN + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","complete","fp","main","age_onset+sex_female+bulbar+delay","Complete case","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,2.1
+"sampling","without","complete","fp","main","age_onset+sex_female+bulbar+delay","Complete case","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","common","raw","main","age_onset+sex_female+bulbar+delay","Common sample","clinical","Clinical",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","common","raw","main","age_onset+sex_female+bulbar+delay","Common sample","GSN","+ GSN",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","common","raw","main","age_onset+sex_female+bulbar+delay","Common sample","IGFBP2","+ IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","common","raw","main","age_onset+sex_female+bulbar+delay","Common sample","MEGF10","+ MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","common","raw","main","age_onset+sex_female+bulbar+delay","Common sample","GSN_IGFBP2","+ GSN + IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","common","raw","main","age_onset+sex_female+bulbar+delay","Common sample","GSN_MEGF10","+ GSN + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","without","common","raw","main","age_onset+sex_female+bulbar+delay","Common sample","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","common","raw","main","age_onset+sex_female+bulbar+delay","Common sample","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","without","common","fp","main","age_onset+sex_female+bulbar+delay","Common sample","clinical","Clinical",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","common","fp","main","age_onset+sex_female+bulbar+delay","Common sample","GSN","+ GSN",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.2
+"sampling","without","common","fp","main","age_onset+sex_female+bulbar+delay","Common sample","IGFBP2","+ IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","common","fp","main","age_onset+sex_female+bulbar+delay","Common sample","MEGF10","+ MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","common","fp","main","age_onset+sex_female+bulbar+delay","Common sample","GSN_IGFBP2","+ GSN + IGFBP2",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","common","fp","main","age_onset+sex_female+bulbar+delay","Common sample","GSN_MEGF10","+ GSN + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","common","fp","main","age_onset+sex_female+bulbar+delay","Common sample","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","common","fp","main","age_onset+sex_female+bulbar+delay","Common sample","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",0,"300","300","300","300","226","0","0",1,0,10,0,0,0.1
+"sampling","without","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","clinical","Clinical",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN","+ GSN",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","IGFBP2","+ IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","MEGF10","+ MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN_IGFBP2","+ GSN + IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN_MEGF10","+ GSN + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_fvc_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","clinical","Clinical",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN","+ GSN",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","IGFBP2","+ IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","MEGF10","+ MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN_IGFBP2","+ GSN + IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN_MEGF10","+ GSN + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_fvc_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC (participants with ALSFRS-R)","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","clinical","Clinical",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN","+ GSN",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","IGFBP2","+ IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","MEGF10","+ MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN_IGFBP2","+ GSN + IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN_MEGF10","+ GSN + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_no_outcome","raw","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","clinical","Clinical",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN","+ GSN",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","IGFBP2","+ IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","MEGF10","+ MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN_IGFBP2","+ GSN + IGFBP2",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN_MEGF10","+ GSN + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.3
+"sampling","without","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","IGFBP2_MEGF10","+ IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
+"sampling","without","imp_no_outcome","fp","main","age_onset+sex_female+bulbar+delay+fvc+c9","Imputed FVC + ALSFRS-R (all participants)","GSN_IGFBP2_MEGF10","+ GSN + IGFBP2 + MEGF10",2,"300","300","300","300","226","0","0",2,0,20,0,0,0.2
