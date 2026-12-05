@@ -1,0 +1,89 @@
+[tel] 300 rows, 645 columns read
+[tel] Dg_als=1: 1 300
+[tel] kept ALS (Dg_als=1 == 1): 300 patients
+[tel] WARNING: TEL_EXCLUDE not set; the 2 unconfirmed samples are NOT excluded (n = 352, not 350)
+[tel] excluded 0 patients whose serum sample identity could not be confirmed: 300 patients left
+[tel] sex: Sex 0 = female (126 women of 300)
+[tel] King's stage from ALSFRS-R items (Balendra 2014), stage 4 = respiratory-insufficiency item < 4; gastrostomy not recorded
+[tel] 630 protein columns; key proteins present: GSN, IGFBP2, MEGF10
+[tel] 300 participants, one sample each (no longitudinal samples)
+[sample QC] rule: > 4 robust SD below the median on >= 3 of GSN, IGFBP2, MEGF10; flagged 0 of 300 samples (0 participants)
+
+== 04_prediction_cv: cross-validated spline model, clinical vs clinical + proteins ==
+cohort tel; clinical set: age_onset, sex_female, bulbar, delay, slope (complete case, common sample); age_onset, sex_female, bulbar, delay, slope, fvc, c9 (imputed); 2 repeats x 5 folds, seed 2026; 5 shuffles (5 per imputation in the imputed cells) (--quick)
+model main  scale hazard, 1 internal knot(s), knot rule lifelines, penalizer 0.01 (every cell)
+model odds  scale odds, 2 internal knot(s), knot rule flexsurv, penalizer 0 (sensitivity: complete case, raw, with slope)
+NfL (nfl_olink) not available in this cohort: the NfL configurations are skipped
+configurations: Clinical; + GSN; + IGFBP2; + MEGF10; + GSN + IGFBP2; + GSN + MEGF10; + IGFBP2 + MEGF10; + GSN + IGFBP2 + MEGF10
+fold matrix over 300 participants with a known outcome (sorted by ID); every analysis set uses its own rows
+imputed data (fvc_no_outcome): m = 2, 300 participants; imputed FVC (participants with ALSFRS-R)
+imputed data (no_outcome): m = 2, 300 participants; imputed FVC + ALSFRS-R (all participants)
+data versions, in run order: complete, common, imp_fvc_no_outcome, imp_no_outcome
+17 cells (anchor x slope x data x transform, main model; plus the odds model in the main complete-case cell)
+  sampling complete             5 cells,   40 CV runs,      750 model fits: 13.8 s
+  sampling common               4 cells,   32 CV runs,      320 model fits: 12.5 s
+  sampling imp_fvc_no_outcome   4 cells,   64 CV runs,      640 model fits: 12.8 s
+  sampling imp_no_outcome       4 cells,   64 CV runs,      640 model fits: 12.5 s
+all CV runs: 0.9 min
+check: AUC/Brier/CITL at 24 months recomputed from the per-repeat OOF predictions vs the engine's: max |difference| 0
+fits: 2350 in total; failed fits 0; failed metric computations 0 (failures.csv)
+  (stage fold_metrics = metrics of a single test fold, e.g. a CalSlope refit in a fold with < 2 deaths; these do not enter the per-seed values, which are computed on the pooled out-of-fold predictions; pooled_metrics would)
+
+sampling anchor, Complete case [complete], raw covariates, with slope, main model; clinical set age_onset+sex_female+bulbar+delay+slope
+  config                          n events  C (SD)         AUC24 (SD)     IBS (SD)       gain C       p shufC   p shufAUC24
+  Clinical                      300    226  0.628 (0.001) 0.709 (0.003) 0.214 (0.001)                NA        NA
+  + GSN                         300    226  0.675 (0.002) 0.788 (0.002) 0.192 (0.000) +0.046       0.17      0.17
+  + IGFBP2                      300    226  0.643 (0.001) 0.728 (0.004) 0.208 (0.001) +0.015       0.17      0.17
+  + MEGF10                      300    226  0.646 (0.003) 0.715 (0.005) 0.208 (0.000) +0.018       0.17      0.17
+  + GSN + IGFBP2                300    226  0.688 (0.003) 0.803 (0.002) 0.187 (0.000) +0.060       0.17      0.17
+  + GSN + MEGF10                300    226  0.693 (0.002) 0.798 (0.004) 0.185 (0.000) +0.064       0.17      0.17
+  + IGFBP2 + MEGF10             300    226  0.664 (0.001) 0.740 (0.002) 0.201 (0.000) +0.035       0.17      0.17
+  + GSN + IGFBP2 + MEGF10       300    226  0.706 (0.002) 0.816 (0.002) 0.178 (0.001) +0.078       0.17      0.17
+
+sampling anchor, Common sample [common], raw covariates, with slope, main model; clinical set age_onset+sex_female+bulbar+delay+slope
+  config                          n events  C (SD)         AUC24 (SD)     IBS (SD)       gain C       p shufC   p shufAUC24
+  Clinical                      300    226  0.628 (0.001) 0.709 (0.003) 0.214 (0.001)                NA        NA
+  + GSN                         300    226  0.675 (0.002) 0.788 (0.002) 0.192 (0.000) +0.046         NA        NA
+  + IGFBP2                      300    226  0.643 (0.001) 0.728 (0.004) 0.208 (0.001) +0.015         NA        NA
+  + MEGF10                      300    226  0.646 (0.003) 0.715 (0.005) 0.208 (0.000) +0.018         NA        NA
+  + GSN + IGFBP2                300    226  0.688 (0.003) 0.803 (0.002) 0.187 (0.000) +0.060         NA        NA
+  + GSN + MEGF10                300    226  0.693 (0.002) 0.798 (0.004) 0.185 (0.000) +0.064         NA        NA
+  + IGFBP2 + MEGF10             300    226  0.664 (0.001) 0.740 (0.002) 0.201 (0.000) +0.035         NA        NA
+  + GSN + IGFBP2 + MEGF10       300    226  0.706 (0.002) 0.816 (0.002) 0.178 (0.001) +0.078         NA        NA
+
+sampling anchor, Imputed FVC (participants with ALSFRS-R) [imp_fvc_no_outcome], raw covariates, with slope, main model; clinical set age_onset+sex_female+bulbar+delay+slope+fvc+c9
+  config                          n events  C (SD)         AUC24 (SD)     IBS (SD)       gain C       p shufC   p shufAUC24
+  Clinical                      300    226  0.627 (0.003) 0.708 (0.006) 0.214 (0.000)                NA        NA
+  + GSN                         300    226  0.674 (0.004) 0.787 (0.005) 0.192 (0.000) +0.047         NA        NA
+  + IGFBP2                      300    226  0.640 (0.002) 0.724 (0.001) 0.209 (0.000) +0.014         NA        NA
+  + MEGF10                      300    226  0.644 (0.007) 0.716 (0.010) 0.208 (0.001) +0.018         NA        NA
+  + GSN + IGFBP2                300    226  0.686 (0.003) 0.801 (0.003) 0.187 (0.001) +0.060         NA        NA
+  + GSN + MEGF10                300    226  0.691 (0.005) 0.797 (0.006) 0.185 (0.001) +0.065         NA        NA
+  + IGFBP2 + MEGF10             300    226  0.661 (0.003) 0.738 (0.002) 0.201 (0.000) +0.035         NA        NA
+  + GSN + IGFBP2 + MEGF10       300    226  0.704 (0.005) 0.813 (0.004) 0.179 (0.001) +0.077         NA        NA
+
+sampling anchor, Imputed FVC + ALSFRS-R (all participants) [imp_no_outcome], raw covariates, with slope, main model; clinical set age_onset+sex_female+bulbar+delay+slope+fvc+c9
+  config                          n events  C (SD)         AUC24 (SD)     IBS (SD)       gain C       p shufC   p shufAUC24
+  Clinical                      300    226  0.627 (0.003) 0.708 (0.006) 0.214 (0.000)                NA        NA
+  + GSN                         300    226  0.674 (0.004) 0.787 (0.005) 0.192 (0.000) +0.047         NA        NA
+  + IGFBP2                      300    226  0.640 (0.002) 0.724 (0.001) 0.209 (0.000) +0.014         NA        NA
+  + MEGF10                      300    226  0.644 (0.007) 0.716 (0.010) 0.208 (0.001) +0.018         NA        NA
+  + GSN + IGFBP2                300    226  0.686 (0.003) 0.801 (0.003) 0.187 (0.001) +0.060         NA        NA
+  + GSN + MEGF10                300    226  0.691 (0.005) 0.797 (0.006) 0.185 (0.001) +0.065         NA        NA
+  + IGFBP2 + MEGF10             300    226  0.661 (0.003) 0.738 (0.002) 0.201 (0.000) +0.035         NA        NA
+  + GSN + IGFBP2 + MEGF10       300    226  0.704 (0.005) 0.813 (0.004) 0.179 (0.001) +0.077         NA        NA
+
+sampling anchor, complete, raw, with slope, odds model (sensitivity); clinical set age_onset+sex_female+bulbar+delay+slope
+  config                          n events  C (SD)         AUC24 (SD)     IBS (SD)       gain C       p shufC   p shufAUC24
+  Clinical                      300    226  0.628 (0.002) 0.706 (0.003) 0.215 (0.001)                NA        NA
+  + GSN                         300    226  0.673 (0.002) 0.784 (0.003) 0.195 (0.000) +0.046         NA        NA
+  + IGFBP2                      300    226  0.643 (0.003) 0.725 (0.000) 0.209 (0.001) +0.015         NA        NA
+  + MEGF10                      300    226  0.644 (0.004) 0.710 (0.007) 0.209 (0.000) +0.016         NA        NA
+  + GSN + IGFBP2                300    226  0.685 (0.003) 0.796 (0.000) 0.190 (0.000) +0.057         NA        NA
+  + GSN + MEGF10                300    226  0.693 (0.004) 0.794 (0.005) 0.187 (0.001) +0.065         NA        NA
+  + IGFBP2 + MEGF10             300    226  0.662 (0.002) 0.737 (0.001) 0.203 (0.000) +0.034         NA        NA
+  + GSN + IGFBP2 + MEGF10       300    226  0.704 (0.003) 0.811 (0.001) 0.181 (0.001) +0.076         NA        NA
+
+out-of-fold predictions (patient level) for 4 main cells written to demo/private/tel/04_prediction_cv
+
+04_prediction_cv finished in 1.1 min (4 workers)
